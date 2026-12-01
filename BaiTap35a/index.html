@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Form đăng ký</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <div class="container">
+
+        <form id="registerForm">
+
+            <h1>ĐĂNG KÝ TÀI KHOẢN</h1>
+            <p class="description">Vui lòng nhập đầy đủ thông tin bên dưới</p>
+
+            <label for="name">Họ và tên</label>
+            <input type="text" id="name"
+                   placeholder="Nhập họ và tên">
+
+            <label for="email">Email</label>
+            <input type="text" id="email"
+                   placeholder="Nhập địa chỉ email">
+
+            <label for="password">Mật khẩu</label>
+            <input type="password" id="password"
+                   placeholder="Nhập mật khẩu">
+
+            <div class="terms">
+                <input type="checkbox" id="agree">
+                <label for="agree">Tôi đồng ý với điều khoản sử dụng</label>
+            </div>
+
+            <p id="error"></p>
+
+            <button type="submit">Đăng ký</button>
+
+            <p id="success"></p>
+
+        </form>
+
+    </div>
+
+</body>
+</html>

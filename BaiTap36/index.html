@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini Game Hứng Táo</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <div class="main-container">
+
+        <h1>🍎 MINI GAME HỨNG TÁO</h1>
+
+        <div class="game-info">
+            <p>Điểm: <span id="score">0</span></p>
+            <p>Mạng sống: <span id="lives">3</span></p>
+        </div>
+
+        <div id="game-container">
+
+            <div id="apple">🍎</div>
+
+            <div id="basket"></div>
+
+            <div id="game-over">
+                <h2>GAME OVER!</h2>
+                <p>Bạn đã kết thúc trò chơi.</p>
+                <p>Điểm của bạn: <span id="finalScore">0</span></p>
+            </div>
+
+        </div>
+
+        <button id="btnStart" onclick="batDau()">Bắt đầu</button>
+
+        <p class="instruction">
+            Sử dụng phím ← và → để di chuyển giỏ hứng táo.
+        </p>
+
+    </div>
+
+</body>
+</html>

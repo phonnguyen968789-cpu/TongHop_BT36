@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đồng hồ đếm ngược</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>ĐỒNG HỒ ĐẾM NGƯỢC</h1>
+
+        <p class="description">
+            Thời gian đếm ngược bắt đầu từ 10 phút
+        </p>
+
+        <div id="timer">10:00</div>
+
+        <div class="buttons">
+            <button id="btnStart" onclick="batDau()">Bắt đầu</button>
+            <button id="btnPause" onclick="tamDung()">Tạm dừng</button>
+            <button id="btnReset" onclick="datLai()">Đặt lại</button>
+        </div>
+
+        <p id="status">Đồng hồ đang chờ bắt đầu</p>
+
+    </div>
+
+    <!-- Modal thông báo hết giờ -->
+    <div id="modal" class="modal">
+
+        <div class="modal-content">
+
+            <h2>HẾT THỜI GIAN!</h2>
+
+            <p>Đồng hồ đếm ngược đã kết thúc.</p>
+
+            <button onclick="dongModal()">Đóng</button>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

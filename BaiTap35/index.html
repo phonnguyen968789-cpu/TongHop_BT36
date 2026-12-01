@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Danh sách sản phẩm</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <h1>DANH SÁCH SẢN PHẨM</h1>
+        <p>Website giới thiệu các sản phẩm điện thoại</p>
+    </header>
+
+    <main class="container">
+
+        <div class="search-box">
+            <input type="text" id="searchInput"
+                   placeholder="Nhập tên sản phẩm cần tìm...">
+
+            <button onclick="timKiem()">Tìm kiếm</button>
+            <button onclick="hienThiSanPham()">Làm mới</button>
+        </div>
+
+        <p id="thongBao"></p>
+
+        <div id="productList" class="product-list">
+        </div>
+
+    </main>
+
+    <footer>
+        <p>Bài tập 35 - Danh sách sản phẩm</p>
+    </footer>
+
+</body>
+</html>
